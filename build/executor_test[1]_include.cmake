@@ -1,0 +1,5 @@
+if(EXISTS "C:/ADAS-Car-Executor/build/executor_test[1]_tests.cmake")
+  include("C:/ADAS-Car-Executor/build/executor_test[1]_tests.cmake")
+else()
+  add_test(executor_test_NOT_BUILT executor_test_NOT_BUILT)
+endif()

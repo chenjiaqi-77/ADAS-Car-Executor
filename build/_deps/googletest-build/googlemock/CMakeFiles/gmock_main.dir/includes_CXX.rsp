@@ -1,0 +1,1 @@
+-isystem "C:/ADAS-Car-Executor/build/_deps/googletest-src/googlemock/include" -isystem "C:/ADAS-Car-Executor/build/_deps/googletest-src/googlemock" -isystem "C:/ADAS-Car-Executor/build/_deps/googletest-src/googletest/include" -isystem "C:/ADAS-Car-Executor/build/_deps/googletest-src/googletest"

@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/ADAS-Car-Executor/build/_deps/googletest-subbuild/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

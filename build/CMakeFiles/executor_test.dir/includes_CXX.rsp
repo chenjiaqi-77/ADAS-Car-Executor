@@ -1,0 +1,1 @@
+-I"C:/ADAS-Car-Executor/include" -isystem "C:/ADAS-Car-Executor/build/_deps/googletest-src/googletest/include" -isystem "C:/ADAS-Car-Executor/build/_deps/googletest-src/googletest"
